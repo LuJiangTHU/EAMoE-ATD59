@@ -17,8 +17,8 @@ tqdm==4.66.2
 
 ## Installation
 ```sh
-git clone https://github.com/LuJiangTHU/Acute_Toxicity_FSL.git
-cd Acute_Toxicity_FSL
+git clone https://github.com/LuJiangTHU/EAMoE-ATD59.git
+cd EAMoE-ATD59
 ```
 Due to the large size of the molecular fingerprint file of compounds in the acute toxicity dataset, it cannot be directly uploaded to this git repository. So please download the `all_descriptors.txt` file from the following website (https://doi.org/10.6084/m9.figshare.27195339.v5) and place it in the directory of `./data/`
 
