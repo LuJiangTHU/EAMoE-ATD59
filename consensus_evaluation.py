@@ -28,12 +28,10 @@ for fold in range(0, num_fold):
 
     endname = 'Women'
     exp_config_file = os.path.join('.', 'config', f'cfg_MoETox_ZSL_{endname}.py')
-    # exp_directory = [os.path.join('/root/fsas/lujiang_data/ZSL_models_on_ATD59/',
-    #                               'experiments',
-    #                               f'cfg_MoETox_ZSL_{endname}_m{i}') for i in range(times)]
-    exp_directory = [os.path.join(
-                                  './experiments',
+    exp_directory = [os.path.join('/root/fsas/lujiang_data/ZSL_models_on_ATD59/',
+                                  'experiments',
                                   f'cfg_MoETox_ZSL_{endname}_m{i}') for i in range(times)]
+
 
     pred = []
     R2_times = []
